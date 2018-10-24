@@ -1,5 +1,5 @@
 ## Setting up Cards Against Oakbank for your own server
-Here is a quick and not overly detailed guide for setting up CAO for your server:
+Here is a quick and not overly detailed guide for setting up CAO for your server. Make sure you read the notes at the bottom of this page.
 
 ### Setting up the DB and Tomcat
 1. Install PostgreSQL, OpenJDK, Maven, certbot, Git, PHP, Tomcat7 (and Tomcat7-admin) and Apache (can be swapped for Nginx) on your server.
