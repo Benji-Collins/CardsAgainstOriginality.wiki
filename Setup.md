@@ -13,7 +13,6 @@ Here is a quick and not overly detailed guide for setting up CAO for your server
 </tomcat-users>`
 
 6. Save and exit.
-7. Go to /var/lib/tomcat7/webapps/ and delete the ROOT folder.
 
 ### Setting up the source files
 1. Clone this repo with `git clone https://github.com/Benji-Collins/CardsAgainstOakbank.git`. I recommend you do this in the /var/www/ folder. 
@@ -36,7 +35,7 @@ Other values can be changed to suit your server.
 
 ### Building
 1. As root, run `psql -h localhost -d cahdb -U pyx -f cah_cards.sql`. This will install all the CAH cards. Change `cahdb` to your database name. You will be asked for the password for the pyx account. There may be 2 errors that occur, these can be ignored.
-2. Go to the root folder of CardsAgainstOakbank (you should have already been there) and run `mvn clean package war:war -Dmaven.buildNumber.doCheck=false -Dmaven.buildNumber.doUpdate=false`. This should create a folder called 'target' and place the ROOT.war (and other files) in it.
+2. Go to the root folder of CardsAgainstOakbank (you should have already been there) and run `./build.sh`. This should create a folder called 'target' and place the ROOT.war (and other files) in it.
 
 ### Deploying the WAR file
 1. Go to http://localhost:8080/manager/admin and find where it says "Deploy directory or WAR file located on server". Enter these values:
